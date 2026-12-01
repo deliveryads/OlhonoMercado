@@ -1,6 +1,6 @@
 /* Service worker do app Olho no Mercado: funcionamento offline.
    Rede primeiro: toda abertura com internet traz o boletim mais recente; sem internet, abre a última versão salva. */
-const CACHE = 'olho-no-mercado-v1';
+const CACHE = 'olho-no-mercado-v2';
 const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
